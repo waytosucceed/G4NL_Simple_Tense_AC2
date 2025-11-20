@@ -1,0 +1,163 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "She _____ to school every day.",
+    "options": ["going", "goes", "went"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "They _____ a movie yesterday.",
+    "options": ["watch", "watched", "will watch"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "We _____ to the park tomorrow.",
+    "options": ["go", "went", "will go"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "He _____ his lunch quickly.",
+    "options": ["eats", "ate", "will eat"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "My mother _____ a new dress last week.",
+    "options": ["buy", "buys", "bought"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "They _____ to the zoo every Sunday.",
+    "options": ["goes", "go", "went"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Tomorrow, I _____ a surprise for my friend.",
+    "options": ["make", "made", "will make"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8",
+    "question": "She _____ very fast yesterday.",
+    "options": ["runs", "ran", "will run"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "We _____ ice cream on hot days.",
+    "options": ["eat", "ate", "will eat"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Last night, it _____ heavily.",
+    "options": ["rained", "raining", "rains"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "He play football every evening.",
+      "He plays football every evening.",
+      "He will played football every evening."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "I will goes to the library tomorrow.",
+      "I will go to the library tomorrow.",
+      "I goes to the library tomorrow."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "They watched a cartoon yesterday.",
+      "They watch a cartoon yesterday.",
+      "They will watched a cartoon yesterday."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She eat her breakfast every morning.",
+      "She eats her breakfast every morning.",
+      "She ate her breakfast every morning."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "We will visit our grandparents next week.",
+      "We visit our grandparents next week.",
+      "We visited our grandparents next week."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Which sentence is in the simple present tense?",
+    "options": [
+      "He plays football every evening.",
+      "He played football yesterday.",
+      "He will play football tomorrow."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Which sentence is in the simple past tense?",
+    "options": [
+      "I walk to school every day.",
+      "I walked to school yesterday.",
+      "I will walk to school tomorrow."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Which sentence is in the simple future tense?",
+    "options": [
+      "She sings beautifully.",
+      "She sang beautifully yesterday.",
+      "She will singed beautifully tomorrow.",
+      "None of the above"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Which sentence is in the simple past tense?",
+    "options": [
+      "I watch a movie every week.",
+      "I watched a movie last night.",
+      "I will watch a movie next week."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Which sentence is in the simple future tense?",
+    "options": [
+      "We eat lunch at noon.",
+      "We ate lunch at noon yesterday.",
+      "We will eat lunch at noon tomorrow."
+    ],
+    "correct": 2
+  }
+]
